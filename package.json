@@ -1,0 +1,43 @@
+{
+  "name": "playwright-pom-framework",
+  "version": "1.0.0",
+  "description": "Playwright testing framework with Page Object Model pattern",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:codegen": "playwright codegen",
+    "test:report": "playwright show-report",
+    "test:install": "playwright install",
+    "lint": "eslint src/ tests/ --ext .ts",
+    "lint:fix": "eslint src/ tests/ --ext .ts --fix",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "page-object-model",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.8.10",
+    "@types/puppeteer": "^5.4.7",
+    "@typescript-eslint/eslint-plugin": "^6.9.1",
+    "@typescript-eslint/parser": "^6.9.1",
+    "eslint": "^8.53.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.3",
+    "puppeteer": "^24.29.1",
+    "typescript": "^5.2.2"
+  },
+  "dependencies": {
+    "veriqa-manual-qa": "^2.0.1",
+    "veriqa-test-advisor": "^1.7.1"
+  }
+}
