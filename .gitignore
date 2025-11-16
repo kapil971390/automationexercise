@@ -11,6 +11,11 @@ playwright/.cache/
 /pdf-reports/
 /screenshots/
 
+# VeriQA Reports - Exclude JSON and HTML, Allow PDF
+veriqa-reports/*.json
+veriqa-reports/*.html
+!veriqa-reports/*.pdf
+
 # Build output
 dist/
 build/
