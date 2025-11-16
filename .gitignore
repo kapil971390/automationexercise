@@ -10,7 +10,8 @@ playwright-report/
 playwright/.cache/
 /pdf-reports/
 /screenshots/
-
+/veriqa-reports/
+/test-screenshots/
 # VeriQA Reports - Exclude JSON and HTML, Allow small PDF only
 veriqa-reports/*.json
 veriqa-reports/*.html
