@@ -14,7 +14,7 @@ playwright/.cache/
 # VeriQA Reports - Exclude JSON and HTML, Allow small PDF only
 veriqa-reports/*.json
 veriqa-reports/*.html
-!veriqa-reports/*.pdf
+veriqa-reports/*.pdf
 # Exclude large PDF files (>50MB)
 pdf-reports/simple-test-report-*.pdf
 pdf-reports/test-report-2025-11-12-*.pdf
