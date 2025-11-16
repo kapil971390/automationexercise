@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeriQA Test Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        
+        .commit-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .commit-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .commit-box h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .commit-box .hash {
+            font-family: monospace;
+            background: #e9ecef;
+            padding: 5px 10px;
+            border-radius: 4px;
+            display: inline-block;
+            margin: 5px 0;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .stat-box {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        
+        .suggestions {
+            display: grid;
+            gap: 15px;
+        }
+        
+        .suggestion {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            border-left: 4px solid;
+        }
+        
+        .suggestion.high { border-left-color: #dc3545; }
+        .suggestion.medium { border-left-color: #ffc107; }
+        .suggestion.low { border-left-color: #28a745; }
+        
+        .suggestion-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .suggestion h3 {
+            margin: 0;
+            color: #333;
+        }
+        
+        .badge {
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+        
+        .badge.high { background: #dc3545; color: white; }
+        .badge.medium { background: #ffc107; color: black; }
+        .badge.low { background: #28a745; color: white; }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        @media print {
+            body { background: white; }
+            .container { max-width: 100%; }
+            .header { background: #667eea !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 VeriQA Test Report</h1>
+            <p>AI-Powered Regression Testing Analysis</p>
+            <p>Generated on 11/16/2025, 9:41:41 PM</p>
+        </div>
+        
+        <div class="section">
+            <h2>📊 Analysis Summary</h2>
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">8</div>
+                    <div>Files Changed</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">484</div>
+                    <div>Lines Added</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">11</div>
+                    <div>Lines Deleted</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">10</div>
+                    <div>Test Suggestions</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>🔄 Commit Information</h2>
+            <div class="commit-info">
+                <div class="commit-box">
+                    <h3>📅 Old Commit</h3>
+                    <div class="hash">b57be02</div>
+                    <p><strong>Message:</strong> chore: remove veriqa packages</p>
+                    <p><strong>Author:</strong> Kapil</p>
+                    <p><strong>Date:</strong> 11/16/2025, 9:32:18 PM</p>
+                </div>
+                <div class="commit-box">
+                    <h3>🆕 New Commit</h3>
+                    <div class="hash">9ec0c1e</div>
+                    <p><strong>Message:</strong> Install veriQA tool</p>
+                    <p><strong>Author:</strong> Kapil</p>
+                    <p><strong>Date:</strong> 11/16/2025, 9:37:44 PM</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>🤖 AI-Powered Test Suggestions</h2>
+            <div class="suggestions">
+                
+                    <div class="suggestion high">
+                        <div class="suggestion-header">
+                            <h3>1. Verify Veriqa Analysis Generation</h3>
+                            <span class="badge high">High</span>
+                        </div>
+                        <p>Trigger a fresh Veriqa analysis (e.g., by making a small code change and re-running the analysis process). Verify that new `analysis-*.json`, `regression-test-report-*.pdf`, and `test-cases-*.csv` files are generated correctly. Check that the `analysis-*.json` contains accurate `oldCommit` and `newCommit` hashes. Inspect the PDF report for expected regression test results.</p>
+                        <p><strong>Category:</strong> Integration</p>
+                        <p><strong>Estimated Time:</strong> 30-60 minutes</p>
+                        <p><strong>Affected File:</strong> <code>.veriqa.json</code></p>
+                    </div>
+                
+                    <div class="suggestion high">
+                        <div class="suggestion-header">
+                            <h3>2. Validate Latest Analysis Link</h3>
+                            <span class="badge high">High</span>
+                        </div>
+                        <p>After a Veriqa analysis run, confirm that the `latest-analysis.json` file's `oldCommit` and `newCommit` values are updated to reflect the most recent commit comparison. Ensure no stale data remains.</p>
+                        <p><strong>Category:</strong> Data</p>
+                        <p><strong>Estimated Time:</strong> 10-20 minutes</p>
+                        <p><strong>Affected File:</strong> <code>veriqa-reports/latest-analysis.json</code></p>
+                    </div>
+                
+                    <div class="suggestion medium">
+                        <div class="suggestion-header">
+                            <h3>3. Verify Regression Test Case Prioritization</h3>
+                            <span class="badge medium">Medium</span>
+                        </div>
+                        <p>Manually review the generated `test-cases-*.csv` files. Confirm that test cases for files with 'Medium' impact changes (as determined by Veriqa) are correctly labeled with 'Medium' priority. Ensure the descriptions accurately reflect the intended test area (e.g., 'basic functionality of analysis JSON').</p>
+                        <p><strong>Category:</strong> Data</p>
+                        <p><strong>Estimated Time:</strong> 20-30 minutes</p>
+                        <p><strong>Affected File:</strong> <code>veriqa-reports/test-cases-*.csv</code></p>
+                    </div>
+                
+                    <div class="suggestion medium">
+                        <div class="suggestion-header">
+                            <h3>4. Negative Test: Invalid Commit Hash</h3>
+                            <span class="badge medium">Medium</span>
+                        </div>
+                        <p>Intentionally provide an invalid or non-existent commit hash to the Veriqa analysis process. Verify that Veriqa gracefully handles the error and provides a clear and informative error message instead of crashing or producing corrupted reports.</p>
+                        <p><strong>Category:</strong> Functional</p>
+                        <p><strong>Estimated Time:</strong> 15-25 minutes</p>
+                        <p><strong>Affected File:</strong> <code>.veriqa.json</code></p>
+                    </div>
+                
+                    <div class="suggestion medium">
+                        <div class="suggestion-header">
+                            <h3>5. Report Generation Without Changes</h3>
+                            <span class="badge medium">Medium</span>
+                        </div>
+                        <p>Run Veriqa analysis when there are no code changes between `oldCommit` and `newCommit`. Verify that the reports are generated correctly, indicating no regressions were detected. Ensure `test-cases-*.csv` is empty or contains appropriate messages.</p>
+                        <p><strong>Category:</strong> Integration</p>
+                        <p><strong>Estimated Time:</strong> 15-25 minutes</p>
+                        <p><strong>Affected File:</strong> <code>veriqa-reports/regression-test-report-*.pdf</code></p>
+                    </div>
+                
+                    <div class="suggestion high">
+                        <div class="suggestion-header">
+                            <h3>6. Report Generation on a specific test file mentioned in CSV</h3>
+                            <span class="badge high">High</span>
+                        </div>
+                        <p>Check that the report does run the test on the file that is mentioned in the CSV file</p>
+                        <p><strong>Category:</strong> Integration</p>
+                        <p><strong>Estimated Time:</strong> 20-30 minutes</p>
+                        <p><strong>Affected File:</strong> <code>veriqa-reports/test-cases-*.csv</code></p>
+                    </div>
+                
+                    <div class="suggestion low">
+                        <div class="suggestion-header">
+                            <h3>7. Verify 'name' parameter in .veriqa.json</h3>
+                            <span class="badge low">Low</span>
+                        </div>
+                        <p>Validate whether the parameter 'name' in .veriqa.json is displayed at any UI element or log messages. Also verify different special characters and long strings as values of 'name'</p>
+                        <p><strong>Category:</strong> UI</p>
+                        <p><strong>Estimated Time:</strong> 10-15 minutes</p>
+                        <p><strong>Affected File:</strong> <code>.veriqa.json</code></p>
+                    </div>
+                
+                    <div class="suggestion medium">
+                        <div class="suggestion-header">
+                            <h3>8. Verify PDF Report Contents</h3>
+                            <span class="badge medium">Medium</span>
+                        </div>
+                        <p>Open the generated regression test reports (`regression-test-report-*.pdf`). Manually verify that the report contains a summary of the detected changes, the prioritized test cases, and any other relevant information as expected. Check for correct formatting and readability.</p>
+                        <p><strong>Category:</strong> UI</p>
+                        <p><strong>Estimated Time:</strong> 20-30 minutes</p>
+                        <p><strong>Affected File:</strong> <code>veriqa-reports/regression-test-report-*.pdf</code></p>
+                    </div>
+                
+                    <div class="suggestion medium">
+                        <div class="suggestion-header">
+                            <h3>9. Test Case Generation with Different Change Types</h3>
+                            <span class="badge medium">Medium</span>
+                        </div>
+                        <p>Introduce different types of code changes (e.g., bug fixes, new feature additions, refactoring) and run Veriqa analysis. Verify that the generated `test-cases-*.csv` files accurately prioritize and categorize the test cases based on the type and impact of each change.</p>
+                        <p><strong>Category:</strong> Functional</p>
+                        <p><strong>Estimated Time:</strong> 30-45 minutes</p>
+                        <p><strong>Affected File:</strong> <code>N/A - Requires code changes</code></p>
+                    </div>
+                
+                    <div class="suggestion low">
+                        <div class="suggestion-header">
+                            <h3>10. Verify Report Metadata</h3>
+                            <span class="badge low">Low</span>
+                        </div>
+                        <p>Check the metadata of generated PDF reports (e.g., author, creation date). Ensure the metadata is accurate and consistent with the Veriqa analysis process and configuration.</p>
+                        <p><strong>Category:</strong> Data</p>
+                        <p><strong>Estimated Time:</strong> 10-15 minutes</p>
+                        <p><strong>Affected File:</strong> <code>veriqa-reports/regression-test-report-*.pdf</code></p>
+                    </div>
+                
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Generated by VeriQA v3.0 - Smart Manual QA Test Advisor</p>
+            <p>🎯 Making regression testing smarter with AI</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -12,7 +12,7 @@ export default defineConfig({
   /* Opt out of parallel tests to use shared user account */
   workers: 1,
   /* Timeout for each test */
-  timeout: 60000, // Increased from 30s to 60s for cart operations
+  timeout: 90000, // Increased to 90s for search operations and complex flows
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
@@ -37,6 +37,10 @@ export default defineConfig({
     
     /* Record video on failure */
     video: 'retain-on-failure',
+    
+    /* Global timeout for search and navigation operations */
+    actionTimeout: 15000, // Increased for search operations
+    navigationTimeout: 30000, // Increased for product loading
   },
 
   /* Configure projects for major browsers */

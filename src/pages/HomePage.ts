@@ -32,6 +32,14 @@ export class HomePage extends BasePage {
       subscribeButton: () => this.page.locator('#subscribe'),
     },
     
+    // Search Section Locators (NEW FEATURE)
+    search: {
+      searchInput: () => this.page.locator('#search_product'),
+      searchButton: () => this.page.locator('#submit_search'),
+      searchResults: () => this.page.locator('.features_items .product-image-wrapper'),
+      noResultsMessage: () => this.page.locator('.alert-info'),
+    },
+    
     // Product Interaction Locators
     products: {
       addToCartButtons: () => this.page.locator('.add-to-cart'),
@@ -182,6 +190,70 @@ export class HomePage extends BasePage {
     } catch (error) {
       console.log(`❌ Newsletter subscription failed: ${error}`);
       throw error;
+    }
+  }
+
+  /**
+   * SEARCH ACTIONS (NEW FEATURE)
+   */
+  async searchProducts(searchTerm: string): Promise<void> {
+    console.log(`🔍 Searching for products: ${searchTerm}`);
+    
+    try {
+      // Navigate to products page first
+      await this.navigateToProducts();
+      
+      // Fill search input
+      await this.fillInput(this.locators.search.searchInput(), searchTerm);
+      
+      // Click search button
+      await this.clickElement(this.locators.search.searchButton());
+      
+      // Wait for search results
+      await this.page.waitForTimeout(2000);
+      console.log('✅ Product search completed');
+      
+    } catch (error) {
+      console.log(`❌ Product search failed: ${error}`);
+      throw error;
+    }
+  }
+
+  async getSearchResultsCount(): Promise<number> {
+    try {
+      const results = await this.locators.search.searchResults().count();
+      console.log(`📊 Found ${results} search results`);
+      return results;
+    } catch (error) {
+      console.log(`❌ Failed to get search results: ${error}`);
+      return 0;
+    }
+  }
+
+  async verifySearchResults(searchTerm: string): Promise<boolean> {
+    console.log(`🔍 Verifying search results for: ${searchTerm}`);
+    
+    try {
+      const resultsCount = await this.getSearchResultsCount();
+      
+      if (resultsCount === 0) {
+        // Check for no results message
+        const noResultsVisible = await this.locators.search.noResultsMessage().isVisible();
+        console.log(`ℹ️ No results found, message visible: ${noResultsVisible}`);
+        return noResultsVisible;
+      }
+      
+      // Verify search term appears in results
+      const firstResult = this.locators.search.searchResults().first();
+      const resultText = await firstResult.textContent();
+      const hasSearchTerm = resultText?.toLowerCase().includes(searchTerm.toLowerCase()) || false;
+      
+      console.log(`✅ Search verification: ${resultsCount} results, term found: ${hasSearchTerm}`);
+      return hasSearchTerm;
+      
+    } catch (error) {
+      console.log(`❌ Search verification failed: ${error}`);
+      return false;
     }
   }
 

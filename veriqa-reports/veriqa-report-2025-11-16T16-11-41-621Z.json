@@ -1,0 +1,317 @@
+{
+  "oldCommit": "b57be02",
+  "newCommit": "9ec0c1e",
+  "changes": {
+    "oldCommit": {
+      "hash": "b57be02",
+      "message": "chore: remove veriqa packages",
+      "author": "Kapil",
+      "email": "kapil9713@gmail.com",
+      "date": "2025-11-16T21:32:18+05:30"
+    },
+    "newCommit": {
+      "hash": "9ec0c1e",
+      "message": "Install veriQA tool",
+      "author": "Kapil",
+      "email": "kapil9713@gmail.com",
+      "date": "2025-11-16T21:37:44+05:30"
+    },
+    "summary": {
+      "filesChanged": 8,
+      "insertions": 484,
+      "deletions": 11
+    },
+    "files": [
+      {
+        "path": ".veriqa.json",
+        "type": "config",
+        "changes": 95,
+        "insertions": 95,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/.veriqa.json",
+            "{",
+            "\"name\": \"playwright-pom-framework\",",
+            "\"frameworks\": [",
+            "\"Playwright\",",
+            "\"Puppeteer\"",
+            "],",
+            "\"testFiles\": [",
+            "\"src/data/testData.ts\",",
+            "\"src/utils/testHelpers.ts\","
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 3189
+        }
+      },
+      {
+        "path": "veriqa-reports/analysis-1763279058762.json",
+        "type": "config",
+        "changes": 130,
+        "insertions": 130,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/veriqa-reports/analysis-1763279058762.json",
+            "{",
+            "\"oldCommit\": \"HEAD~1\",",
+            "\"newCommit\": \"HEAD\",",
+            "\"changes\": [",
+            "{",
+            "\"file\": \"src/reporters/customPDFReporter.js\",",
+            "\"type\": \"source\",",
+            "\"diff\": \"diff --git a/src/reporters/customPDFReporter.js b/src/reporters/customPDFReporter.js\\nindex a1dad5e..02a6b18 100644\\n--- a/src/reporters/customPDFReporter.js\\n+++ b/src/reporters/customPDFReporter.js\\n@@ -190,3 +190,4 @@ class CustomPDFReporter {\\n }\\n \\n module.exports = CustomPDFReporter;\\n+// test is modified\\n\\\\ No newline at end of file\\n\",",
+            "\"addedLines\": 2,"
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": true,
+          "diffSize": 63263
+        }
+      },
+      {
+        "path": "veriqa-reports/analysis-1763279229559.json",
+        "type": "config",
+        "changes": 152,
+        "insertions": 152,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/veriqa-reports/analysis-1763279229559.json",
+            "{",
+            "\"oldCommit\": \"91fce04\",",
+            "\"newCommit\": \"71cb3a8\",",
+            "\"changes\": [",
+            "{",
+            "\"file\": \"src/reporters/customPDFReporter.js\",",
+            "\"type\": \"source\",",
+            "\"diff\": \"diff --git a/src/reporters/customPDFReporter.js b/src/reporters/customPDFReporter.js\\nindex a1dad5e..02a6b18 100644\\n--- a/src/reporters/customPDFReporter.js\\n+++ b/src/reporters/customPDFReporter.js\\n@@ -190,3 +190,4 @@ class CustomPDFReporter {\\n }\\n \\n module.exports = CustomPDFReporter;\\n+// test is modified\\n\\\\ No newline at end of file\\n\",",
+            "\"addedLines\": 2,"
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": true,
+          "diffSize": 64966
+        }
+      },
+      {
+        "path": "veriqa-reports/latest-analysis.json",
+        "type": "config",
+        "changes": 109,
+        "insertions": 98,
+        "deletions": 11,
+        "content": {
+          "additions": [
+            "++ b/veriqa-reports/latest-analysis.json",
+            "\"oldCommit\": \"91fce04\",",
+            "\"newCommit\": \"71cb3a8\",",
+            "{",
+            "\"file\": \"src/reporters/customPDFReporter.js\",",
+            "\"type\": \"source\",",
+            "\"diff\": \"diff --git a/src/reporters/customPDFReporter.js b/src/reporters/customPDFReporter.js\\nindex a1dad5e..02a6b18 100644\\n--- a/src/reporters/customPDFReporter.js\\n+++ b/src/reporters/customPDFReporter.js\\n@@ -190,3 +190,4 @@ class CustomPDFReporter {\\n }\\n \\n module.exports = CustomPDFReporter;\\n+// test is modified\\n\\\\ No newline at end of file\\n\",",
+            "\"addedLines\": 2,",
+            "\"removedLines\": 1",
+            "},"
+          ],
+          "deletions": [
+            "-- a/veriqa-reports/latest-analysis.json",
+            "\"oldCommit\": \"HEAD~1\",",
+            "\"newCommit\": \"HEAD\",",
+            "\"diff\": \"diff --git a/veriqa-reports/latest-analysis.json b/veriqa-reports/latest-analysis.json\\nnew file mode 100644\\nindex 0000000..5560639\\n--- /dev/null\\n+++ b/veriqa-reports/latest-analysis.json\\n@@ -0,0 +1,34 @@\\n+{\\n+  \\\"oldCommit\\\": \\\"5798b86\\\",\\n+  \\\"newCommit\\\": \\\"91fce04\\\",\\n+  \\\"changes\\\": [\\n+    {\\n+      \\\"file\\\": \\\".gitignore\\\",\\n+      \\\"type\\\": \\\"other\\\",\\n+      \\\"diff\\\": \\\"diff --git a/.gitignore b/.gitignore\\\\nindex c768f14..7f47028 100644\\\\n--- a/.gitignore\\\\n+++ b/.gitignore\\\\n@@ -8,6 +8,8 @@ yarn-error.log*\\\\n test-results/\\\\n playwright-report/\\\\n playwright/.cache/\\\\n+/pdf-reports/\\\\n+/screenshots/\\\\n \\\\n # Build output\\\\n dist/\\\\n\\\",\\n+      \\\"addedLines\\\": 3,\\n+      \\\"removedLines\\\": 1\\n+    }\\n+  ],\\n+  \\\"impact\\\": {\\n+    \\\"high\\\": [],\\n+    \\\"medium\\\": [],\\n+    \\\"low\\\": [\\n+      {\\n+        \\\"file\\\": \\\".gitignore\\\",\\n+        \\\"type\\\": \\\"other\\\",\\n+        \\\"diff\\\": \\\"diff --git a/.gitignore b/.gitignore\\\\nindex c768f14..7f47028 100644\\\\n--- a/.gitignore\\\\n+++ b/.gitignore\\\\n@@ -8,6 +8,8 @@ yarn-error.log*\\\\n test-results/\\\\n playwright-report/\\\\n playwright/.cache/\\\\n+/pdf-reports/\\\\n+/screenshots/\\\\n \\\\n # Build output\\\\n dist/\\\\n\\\",\\n+        \\\"addedLines\\\": 3,\\n+        \\\"removedLines\\\": 1\\n+      }\\n+    ],\\n+    \\\"summary\\\": {\\n+      \\\"totalFiles\\\": 1,\\n+      \\\"sourceFiles\\\": 0,\\n+      \\\"testFiles\\\": 0,\\n+      \\\"configFiles\\\": 0\\n+    }\\n+  },\\n+  \\\"recommendations\\\": [],\\n+  \\\"analysisDate\\\": \\\"2025-11-16T07:27:43.957Z\\\"\\n+}\\n\\\\ No newline at end of file\\n\",",
+            "\"addedLines\": 35,",
+            "\"diff\": \"diff --git a/veriqa-reports/latest-analysis.json b/veriqa-reports/latest-analysis.json\\nnew file mode 100644\\nindex 0000000..5560639\\n--- /dev/null\\n+++ b/veriqa-reports/latest-analysis.json\\n@@ -0,0 +1,34 @@\\n+{\\n+  \\\"oldCommit\\\": \\\"5798b86\\\",\\n+  \\\"newCommit\\\": \\\"91fce04\\\",\\n+  \\\"changes\\\": [\\n+    {\\n+      \\\"file\\\": \\\".gitignore\\\",\\n+      \\\"type\\\": \\\"other\\\",\\n+      \\\"diff\\\": \\\"diff --git a/.gitignore b/.gitignore\\\\nindex c768f14..7f47028 100644\\\\n--- a/.gitignore\\\\n+++ b/.gitignore\\\\n@@ -8,6 +8,8 @@ yarn-error.log*\\\\n test-results/\\\\n playwright-report/\\\\n playwright/.cache/\\\\n+/pdf-reports/\\\\n+/screenshots/\\\\n \\\\n # Build output\\\\n dist/\\\\n\\\",\\n+      \\\"addedLines\\\": 3,\\n+      \\\"removedLines\\\": 1\\n+    }\\n+  ],\\n+  \\\"impact\\\": {\\n+    \\\"high\\\": [],\\n+    \\\"medium\\\": [],\\n+    \\\"low\\\": [\\n+      {\\n+        \\\"file\\\": \\\".gitignore\\\",\\n+        \\\"type\\\": \\\"other\\\",\\n+        \\\"diff\\\": \\\"diff --git a/.gitignore b/.gitignore\\\\nindex c768f14..7f47028 100644\\\\n--- a/.gitignore\\\\n+++ b/.gitignore\\\\n@@ -8,6 +8,8 @@ yarn-error.log*\\\\n test-results/\\\\n playwright-report/\\\\n playwright/.cache/\\\\n+/pdf-reports/\\\\n+/screenshots/\\\\n \\\\n # Build output\\\\n dist/\\\\n\\\",\\n+        \\\"addedLines\\\": 3,\\n+        \\\"removedLines\\\": 1\\n+      }\\n+    ],\\n+    \\\"summary\\\": {\\n+      \\\"totalFiles\\\": 1,\\n+      \\\"sourceFiles\\\": 0,\\n+      \\\"testFiles\\\": 0,\\n+      \\\"configFiles\\\": 0\\n+    }\\n+  },\\n+  \\\"recommendations\\\": [],\\n+  \\\"analysisDate\\\": \\\"2025-11-16T07:27:43.957Z\\\"\\n+}\\n\\\\ No newline at end of file\\n\",",
+            "\"addedLines\": 35,",
+            "\"low\": [],",
+            "\"totalFiles\": 2,",
+            "\"sourceFiles\": 0,"
+          ],
+          "hasBinaryChanges": true,
+          "diffSize": 64673
+        }
+      },
+      {
+        "path": "veriqa-reports/regression-test-report-1763279078601.pdf",
+        "type": "source",
+        "content": {
+          "additions": [],
+          "deletions": [],
+          "hasBinaryChanges": true,
+          "diffSize": 263
+        }
+      },
+      {
+        "path": "veriqa-reports/regression-test-report-1763279259266.pdf",
+        "type": "source",
+        "content": {
+          "additions": [],
+          "deletions": [],
+          "hasBinaryChanges": true,
+          "diffSize": 263
+        }
+      },
+      {
+        "path": "veriqa-reports/test-cases-1763279079149.csv",
+        "type": "source",
+        "changes": 4,
+        "insertions": 4,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/veriqa-reports/test-cases-1763279079149.csv",
+            "Priority,Test Type,Description,Estimated Time,File,Reason",
+            "Medium,Smoke Test,\"Verify basic functionality of veriqa-reports/analysis-1763278102341.json\",15-30 minutes,veriqa-reports/analysis-1763278102341.json,\"Medium impact changes detected\"",
+            "Medium,Smoke Test,\"Verify basic functionality of veriqa-reports/analysis-1763278998914.json\",15-30 minutes,veriqa-reports/analysis-1763278998914.json,\"Medium impact changes detected\"",
+            "Medium,Smoke Test,\"Verify basic functionality of veriqa-reports/latest-analysis.json\",15-30 minutes,veriqa-reports/latest-analysis.json,\"Medium impact changes detected\""
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 852
+        }
+      },
+      {
+        "path": "veriqa-reports/test-cases-1763279259846.csv",
+        "type": "source",
+        "changes": 5,
+        "insertions": 5,
+        "deletions": 0,
+        "content": {
+          "additions": [
+            "++ b/veriqa-reports/test-cases-1763279259846.csv",
+            "Priority,Test Type,Description,Estimated Time,File,Reason",
+            "Medium,Smoke Test,\"Verify basic functionality of veriqa-reports/analysis-1763278063957.json\",15-30 minutes,veriqa-reports/analysis-1763278063957.json,\"Medium impact changes detected\"",
+            "Medium,Smoke Test,\"Verify basic functionality of veriqa-reports/analysis-1763278102341.json\",15-30 minutes,veriqa-reports/analysis-1763278102341.json,\"Medium impact changes detected\"",
+            "Medium,Smoke Test,\"Verify basic functionality of veriqa-reports/analysis-1763278998914.json\",15-30 minutes,veriqa-reports/analysis-1763278998914.json,\"Medium impact changes detected\"",
+            "Medium,Smoke Test,\"Verify basic functionality of veriqa-reports/latest-analysis.json\",15-30 minutes,veriqa-reports/latest-analysis.json,\"Medium impact changes detected\""
+          ],
+          "deletions": [
+            "-- /dev/null"
+          ],
+          "hasBinaryChanges": false,
+          "diffSize": 1036
+        }
+      }
+    ]
+  },
+  "suggestions": [
+    {
+      "id": "ai-1",
+      "title": "Verify Veriqa Analysis Generation",
+      "description": "Trigger a fresh Veriqa analysis (e.g., by making a small code change and re-running the analysis process). Verify that new `analysis-*.json`, `regression-test-report-*.pdf`, and `test-cases-*.csv` files are generated correctly. Check that the `analysis-*.json` contains accurate `oldCommit` and `newCommit` hashes. Inspect the PDF report for expected regression test results.",
+      "priority": "High",
+      "category": "Integration",
+      "affectedFile": ".veriqa.json",
+      "estimatedTime": "30-60 minutes",
+      "riskLevel": "High",
+      "source": "AI"
+    },
+    {
+      "id": "ai-2",
+      "title": "Validate Latest Analysis Link",
+      "description": "After a Veriqa analysis run, confirm that the `latest-analysis.json` file's `oldCommit` and `newCommit` values are updated to reflect the most recent commit comparison. Ensure no stale data remains.",
+      "priority": "High",
+      "category": "Data",
+      "affectedFile": "veriqa-reports/latest-analysis.json",
+      "estimatedTime": "10-20 minutes",
+      "riskLevel": "High",
+      "source": "AI"
+    },
+    {
+      "id": "ai-3",
+      "title": "Verify Regression Test Case Prioritization",
+      "description": "Manually review the generated `test-cases-*.csv` files. Confirm that test cases for files with 'Medium' impact changes (as determined by Veriqa) are correctly labeled with 'Medium' priority. Ensure the descriptions accurately reflect the intended test area (e.g., 'basic functionality of analysis JSON').",
+      "priority": "Medium",
+      "category": "Data",
+      "affectedFile": "veriqa-reports/test-cases-*.csv",
+      "estimatedTime": "20-30 minutes",
+      "riskLevel": "Medium",
+      "source": "AI"
+    },
+    {
+      "id": "ai-4",
+      "title": "Negative Test: Invalid Commit Hash",
+      "description": "Intentionally provide an invalid or non-existent commit hash to the Veriqa analysis process. Verify that Veriqa gracefully handles the error and provides a clear and informative error message instead of crashing or producing corrupted reports.",
+      "priority": "Medium",
+      "category": "Functional",
+      "affectedFile": ".veriqa.json",
+      "estimatedTime": "15-25 minutes",
+      "riskLevel": "Medium",
+      "source": "AI"
+    },
+    {
+      "id": "ai-5",
+      "title": "Report Generation Without Changes",
+      "description": "Run Veriqa analysis when there are no code changes between `oldCommit` and `newCommit`. Verify that the reports are generated correctly, indicating no regressions were detected. Ensure `test-cases-*.csv` is empty or contains appropriate messages.",
+      "priority": "Medium",
+      "category": "Integration",
+      "affectedFile": "veriqa-reports/regression-test-report-*.pdf",
+      "estimatedTime": "15-25 minutes",
+      "riskLevel": "Low",
+      "source": "AI"
+    },
+    {
+      "id": "ai-6",
+      "title": "Report Generation on a specific test file mentioned in CSV",
+      "description": "Check that the report does run the test on the file that is mentioned in the CSV file",
+      "priority": "High",
+      "category": "Integration",
+      "affectedFile": "veriqa-reports/test-cases-*.csv",
+      "estimatedTime": "20-30 minutes",
+      "riskLevel": "High",
+      "source": "AI"
+    },
+    {
+      "id": "ai-7",
+      "title": "Verify 'name' parameter in .veriqa.json",
+      "description": "Validate whether the parameter 'name' in .veriqa.json is displayed at any UI element or log messages. Also verify different special characters and long strings as values of 'name'",
+      "priority": "Low",
+      "category": "UI",
+      "affectedFile": ".veriqa.json",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "Low",
+      "source": "AI"
+    },
+    {
+      "id": "ai-8",
+      "title": "Verify PDF Report Contents",
+      "description": "Open the generated regression test reports (`regression-test-report-*.pdf`). Manually verify that the report contains a summary of the detected changes, the prioritized test cases, and any other relevant information as expected. Check for correct formatting and readability.",
+      "priority": "Medium",
+      "category": "UI",
+      "affectedFile": "veriqa-reports/regression-test-report-*.pdf",
+      "estimatedTime": "20-30 minutes",
+      "riskLevel": "Medium",
+      "source": "AI"
+    },
+    {
+      "id": "ai-9",
+      "title": "Test Case Generation with Different Change Types",
+      "description": "Introduce different types of code changes (e.g., bug fixes, new feature additions, refactoring) and run Veriqa analysis. Verify that the generated `test-cases-*.csv` files accurately prioritize and categorize the test cases based on the type and impact of each change.",
+      "priority": "Medium",
+      "category": "Functional",
+      "affectedFile": "N/A - Requires code changes",
+      "estimatedTime": "30-45 minutes",
+      "riskLevel": "Medium",
+      "source": "AI"
+    },
+    {
+      "id": "ai-10",
+      "title": "Verify Report Metadata",
+      "description": "Check the metadata of generated PDF reports (e.g., author, creation date). Ensure the metadata is accurate and consistent with the Veriqa analysis process and configuration.",
+      "priority": "Low",
+      "category": "Data",
+      "affectedFile": "veriqa-reports/regression-test-report-*.pdf",
+      "estimatedTime": "10-15 minutes",
+      "riskLevel": "Low",
+      "source": "AI"
+    }
+  ],
+  "analysisDate": "2025-11-16T16:11:29.042Z",
+  "savedAt": "2025-11-16T16:11:29.042Z"
+}
