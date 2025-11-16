@@ -1,0 +1,4 @@
+Priority,Test Type,Description,Estimated Time,File,Reason
+Medium,Smoke Test,"Verify basic functionality of veriqa-reports/analysis-1763278102341.json",15-30 minutes,veriqa-reports/analysis-1763278102341.json,"Medium impact changes detected"
+Medium,Smoke Test,"Verify basic functionality of veriqa-reports/analysis-1763278998914.json",15-30 minutes,veriqa-reports/analysis-1763278998914.json,"Medium impact changes detected"
+Medium,Smoke Test,"Verify basic functionality of veriqa-reports/latest-analysis.json",15-30 minutes,veriqa-reports/latest-analysis.json,"Medium impact changes detected"
