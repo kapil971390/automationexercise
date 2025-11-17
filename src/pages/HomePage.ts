@@ -32,7 +32,7 @@ export class HomePage extends BasePage {
       subscribeButton: () => this.page.locator('#subscribe'),
     },
     
-    // Search Section Locators (NEW FEATURE)
+    // Search Section Locators (NEW FEATURE - ENHANCED FOR TESTING)
     search: {
       searchInput: () => this.page.locator('#search_product'),
       searchButton: () => this.page.locator('#submit_search'),

@@ -12,7 +12,8 @@
     "tests/ecommerce-journey.spec.ts",
     "tests/enhanced-homepage.spec.ts",
     "tests/homepage.spec.ts",
-    "tests/login.spec.ts"
+    "tests/login.spec.ts",
+    "tests/product-search.spec.ts"
   ],
   "sourceFiles": [
     ".eslintrc.js",
@@ -60,9 +61,11 @@
     "tests/ecommerce-journey.spec.ts",
     "tests/enhanced-homepage.spec.ts",
     "tests/homepage.spec.ts",
-    "tests/login.spec.ts"
+    "tests/login.spec.ts",
+    "tests/product-search.spec.ts"
   ],
   "structure": {
+    "..bfg-report": "directory",
     ".github": "directory",
     ".veriqa": "directory",
     "mappings": "directory",
@@ -89,7 +92,7 @@
       "typescript": "^5.2.2"
     }
   },
-  "setupDate": "2025-11-16T16:05:32.762Z",
-  "version": "3.0.0",
-  "lastUpdated": "2025-11-16T16:05:32.762Z"
+  "setupDate": "2025-11-17T13:50:17.861Z",
+  "version": "3.0.2",
+  "lastUpdated": "2025-11-17T13:50:17.861Z"
 }
