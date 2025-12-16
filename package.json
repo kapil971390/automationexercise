@@ -35,5 +35,8 @@
     "jspdf": "^3.0.3",
     "puppeteer": "^24.29.1",
     "typescript": "^5.2.2"
+  },
+  "dependencies": {
+    "veriqa": "^4.2.0"
   }
 }
